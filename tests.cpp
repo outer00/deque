@@ -7,10 +7,7 @@
 #include <cassert>
 #include <deque>
 
-//#include "deque.h"
-
-template <typename T>
-using Deque = std::deque<T>;
+#include "deque.h"
 
 namespace TestsByMesyarik {
 
